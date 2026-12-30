@@ -22,7 +22,7 @@ export type TechSection = {
 
 export const site = {
   name: "Haben Gebrekidan",
-  email: "hgebrek3@jh.edu",
+  email: "habentek8@gmail.com",
   description:
     "Mechatronics engineer working in robotics and control, from hardware and software to system integration.",
   profileImage: {
@@ -49,8 +49,8 @@ export const socials: SocialLink[] = [
   },
   {
     label: "Email",
-    href: "mailto:hgebrek3@jh.edu",
-    text: "hgebrek3@jh.edu",
+    href: "mailto:habentek8@gmail.com",
+    text: "habentek8@gmail.com",
   },
 ];
 
@@ -71,8 +71,9 @@ export const homeSections: HomeSection[] = [
   {
     title: "Robotics",
     paragraphs: [
-      "At the MUSiiC Lab / LCSR at Johns Hopkins University, I build ROS 2 control pipelines for cooperative UR5e motion, including impedance and admittance control, perception-driven planning, and simulation-to-hardware validation.",
-      "I've also worked on mobile robot SLAM and navigation, URScript hand-guiding modes, embedded motion control with Arduino, and mechatronics projects spanning sensing, actuation, and hardware integration.",
+      "At PHALANX Alpha I lead transfer-mission software for bed-to-powered-wheelchair transfers, building ROS 2 Humble and Gazebo Fortress stacks with safety-critical state machines from simulation through bench and mannequin validation.",
+      "At the MUSiiC Lab / LCSR at Johns Hopkins University, I develop ROS 2 autonomy for image-guided breast cancer surgery on an ARPA-H PSI program—UR5e control, stereo vision, 3D Slicer integration with Kitware, and simulation-to-hardware validation.",
+      "Earlier work includes TurtleBot SLAM and navigation, URScript cooperative control, and Arduino-based motion control across full mechatronics integration.",
     ],
   },
   {
@@ -86,8 +87,8 @@ export const homeSections: HomeSection[] = [
   {
     title: "Software & AI",
     paragraphs: [
-      "I develop the software layers that make complex systems usable and reliable — from ROS 2 node architecture and real-time control code to Python tooling for data acquisition, analysis, and deployment.",
-      "My machine learning work includes benchmarking lightweight segmentation models for edge deployment, with experience in PyTorch, model evaluation, and building practical pipelines from research to implementation.",
+      "I develop the software layers that make complex systems usable and reliable — ROS 2 node architecture, safety-critical FSM autonomy, pytest-backed mission software, and Python tooling for logging, analysis, and deployment.",
+      "My machine learning work spans surgical instrument and tissue tracking for navigation, plus benchmarking lightweight segmentation models for edge deployment in PyTorch.",
     ],
   },
 ];
@@ -101,7 +102,8 @@ export const techSections: TechSection[] = [
     stacks: [
       {
         label: "robot software",
-        items: "ROS 1/2 • Gazebo • RViz • MoveIt • SLAM • localization • navigation • sim-to-real",
+        items:
+          "ROS 1/2 • Gazebo Fortress • RViz • MoveIt • SLAM • localization • navigation • FSM autonomy • sim-to-real",
       },
       {
         label: "manipulation & platforms",
@@ -112,7 +114,7 @@ export const techSections: TechSection[] = [
       {
         label: "perception & integration",
         items:
-          "OpenCV • 3D Slicer • robot–camera synchronization • multi-view imaging • hardware validation",
+          "OpenCV • 3D Slicer • stereo & fluorescence imaging • robot–camera synchronization • multi-node ROS 2 integration • hardware validation",
       },
     ],
   },

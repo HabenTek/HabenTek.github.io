@@ -45,17 +45,24 @@ export const resumeSections: ResumeSection[] = [
     heading: "Experience",
     entries: [
       {
-        title: "Research Assistant, Medical Robotics — MUSiiC Lab / LCSR, Johns Hopkins University",
+        title: "Lead Robotics Systems Engineer — PHALANX Alpha, Module 3 Transfer Mission Integration",
+        date: "Oct 2026 – Present",
+        byline: "Remote",
+        details: [
+          "Lead the transfer-mission software for a bed-to-powered-wheelchair transfer, advancing the system from simulation to no-load bench testing and loaded mannequin validation.",
+          "Designed and validated the ROS 2 Humble and Gazebo Fortress mission software, implementing safety-critical state machine logic, automated pytest testing, transition logging, and engineering documentation.",
+        ],
+      },
+      {
+        title: "Research Assistant, Medical Robotics — Johns Hopkins University LCSR / MUSiiC Lab",
         titleHref: "https://lcsr.jhu.edu/",
         date: "Aug 2025 – Present",
         byline: "Baltimore, MD",
         details: [
-          "Executed one of four core workstreams in a large-scale ARPA-H-funded PSI project involving 100+ collaborators, focused on image-guided intraoperative robotic assistance for breast cancer surgery.",
-          "Architected modular ROS 2 autonomy and real-time control pipelines, including cooperative and autonomous UR5e motion with impedance and admittance control, for repeatable lumpectomy cavity scanning via multi-node coordination through topics, services, and actions.",
-          "Integrated perception with robotic motion by synchronizing image acquisition with robot trajectories to support multi-view coverage planning and surgical cavity documentation.",
-          "Collaborated with Kitware on custom 3D Slicer application development, integrating surgical visualization, robot control, and workflow validation tools.",
-          "Built Gazebo and RViz simulation environments to model and de-risk robotic behaviors before hardware deployment; identified failure modes, debugged root causes, proposed design improvements, and validated solutions through simulation and real hardware testing.",
-          "Conducted phantom and ex-vivo experiments to characterize robotic workflow performance and accuracy; results presented at ARPA-H site-visit demonstrations and contributing to a first-author manuscript in preparation.",
+          "Developed ROS 2 autonomy and real-time control pipelines for image-guided robotic breast cancer surgery as part of an ARPA-H Precision Surgical Intervention project involving 100+ collaborators.",
+          "Integrated computer vision with UR5e robot motion for synchronized stereo image acquisition, multi-view surgical cavity scanning, and workflow automation.",
+          "Developed machine learning models for surgical instrument and tissue tracking using stereo and fluorescence imaging to support image-guided surgical navigation.",
+          "Built and validated robotic systems in Gazebo, RViz, and hardware experiments, collaborating with Kitware on 3D Slicer integration and contributing to ARPA-H demonstrations and a first-author manuscript in preparation.",
         ],
       },
       {
@@ -64,7 +71,7 @@ export const resumeSections: ResumeSection[] = [
         byline: "Syracuse, NY",
         details: [
           "Assisted in dock manufacturing and testing, including PCB design for power electronics, microcontroller programming, and prototype development and validation prior to deployment.",
-          "Performed electrical maintenance, wiring diagram verification, and compliance checks against standard requirements, working with motors and drives.",
+          "Performed electrical maintenance, wiring diagram verification, and compliance checks for motors and drives.",
         ],
       },
       {
@@ -73,8 +80,8 @@ export const resumeSections: ResumeSection[] = [
         date: "Aug 2023 – Jan 2024",
         byline: "Syracuse, NY",
         details: [
-          "Led weekly recitation sessions for Introduction to Electrical Circuits, reinforcing course material on circuit analysis, theorems, and fundamental electrical concepts.",
-          "Held office hours and provided hands-on lab guidance, grading assignments and exams while offering feedback to reinforce student understanding.",
+          "Led weekly recitations for Introduction to Electrical Circuits, covering circuit analysis, theorems, and core electrical concepts.",
+          "Held office hours, provided lab guidance, and graded assignments and exams.",
         ],
       },
       {

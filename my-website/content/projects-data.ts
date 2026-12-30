@@ -35,7 +35,7 @@ export const projects: Project[] = [
       "Surgical Robotics",
     ],
     description:
-      "Integrated UR5e robot control, surgical endoscope imaging, and 3D Slicer visualization into a unified clinical workflow, enabling cooperative robot positioning and automated field-scan motions for breast tumor localization and high-resolution cavity imaging. Built live demo and interface-testing tools to validate real-time data flow between robotic hardware, imaging devices, and planning software.",
+      "Integrated UR5e robot control, surgical endoscope imaging, and 3D Slicer visualization into a unified clinical workflow for cooperative positioning and automated cavity scanning. Built live demo and interface-testing tools to validate real-time data flow between robotic hardware, imaging devices, and planning software. Technical article on the Kitware blog (March 2026).",
     links: [
       {
         label: "Kitware Technical Article",
@@ -89,7 +89,7 @@ export const projects: Project[] = [
       "Kvasir-SEG",
     ],
     description:
-      "Machine learning benchmark for point-of-care medical image segmentation. Compared U-Net, MedT, and UNeXt CNN and Transformer-based models across accuracy, efficiency, and latency on edge-deployment constraints. Developed an accuracy–efficiency score that identified UNeXt as the strongest candidate. First-author paper accepted at ICBET 2026.",
+      "Benchmarked U-Net, MedT, and UNeXt for point-of-care segmentation across accuracy, efficiency, and latency. Developed an accuracy–efficiency score that identified UNeXt as the strongest edge-deployment candidate. First-author paper accepted at ICBET 2026.",
     links: [
       {
         label: "GitHub Repository",
@@ -105,6 +105,21 @@ export const projects: Project[] = [
       href: "https://github.com/HabenTek/Point-of-Care-Segmentation-",
       src: "/projects/poc-segmentation.png",
       alt: "Comparison of U-Net, UNeXt, and MedT segmentation results",
+      variant: "photo",
+    },
+  },
+  {
+    id: "ultrasound-impedance-control",
+    title: "Ultrasound-Guided Robotic Impedance Control",
+    tags: ["ROS", "MATLAB", "Python", "Impedance Control", "UR5e", "Ultrasound Imaging"],
+    description:
+      "Implemented real-time impedance control for a UR5e manipulator with stiffness modulation driven by ultrasound-derived signals. Validated closed-loop behavior through hardware experiments, analyzing stability and responsiveness in human-interactive settings.",
+    links: [],
+    preview: {
+      type: "image",
+      href: "/projects",
+      src: "/projects/ur5e.png",
+      alt: "Universal Robots UR5e collaborative robot arm",
       variant: "photo",
     },
   },
