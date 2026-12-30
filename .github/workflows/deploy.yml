@@ -1,16 +1,12 @@
+# Manual / optional CI deploy. Live site is published from the gh-pages branch.
+# Run from Actions → "Deploy to GitHub Pages" → Run workflow when GitHub runners work.
 name: Deploy to GitHub Pages
 
 on:
-  push:
-    branches: [dev]
   workflow_dispatch:
 
 permissions:
   contents: write
-
-concurrency:
-  group: "pages-${{ github.ref }}"
-  cancel-in-progress: true
 
 jobs:
   deploy:
