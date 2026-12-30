@@ -24,7 +24,7 @@ export const site = {
   name: "Haben Gebrekidan",
   email: "habentek8@gmail.com",
   description:
-    "Mechatronics engineer working in robotics and control, from hardware and software to system integration.",
+    "Mechatronics engineer focused on robotic system integration and sim-to-real, with past experience in control, power electronics, and board-level hardware and software.",
   profileImage: {
     src: "/profile.jpeg",
     alt: "Professional portrait of Haben Gebrekidan",
@@ -61,9 +61,15 @@ export const heroLines = [
     mutedAfter: ",",
   },
   {
-    text: "robotics and control",
-    mutedBefore: "working in",
-    mutedAfter: ", from hardware and software to system integration.",
+    text: "robotic system integration and sim-to-real",
+    mutedBefore: "currently working in",
+    mutedAfter: ",",
+  },
+  {
+    text:
+      "control systems and algorithms, power electronics, and board-level test, debug, and hardware–software systems",
+    mutedBefore: "with past experience in",
+    mutedAfter: ".",
   },
 ] as const;
 
